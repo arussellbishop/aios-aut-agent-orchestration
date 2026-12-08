@@ -15,7 +15,7 @@ The research title is **Resource-Efficient Distributed AI Agent Orchestration: A
 - **Experimental**: results collected under the AEB protocol.
 - **Planned**: specified, not yet executed.
 
-The current project has a **257-test passing local AIOS baseline**. This does not establish live AUT acceptance. The v1.2.0 source package is staged for AUT, not installed. Cross-machine live acceptance remains outstanding; unattended AUT engineering is disabled.
+The frozen project baseline is **257 passing local AIOS tests**. The latest operator-verified AUT pre-install baseline is **567 passed in 70.86 seconds**; the historical 566-passed/1-failed run was resolved by correcting an outdated requirement-count assertion after ATU-UM-01 legitimately raised the count from 177 to 178. This does not establish post-install acceptance: a fresh full AUT regression after v1.2.0 installation is mandatory. The v1.2.0 package is staged, not installed. Cross-machine live acceptance remains outstanding; unattended AUT engineering is disabled.
 
 ## Documents
 
