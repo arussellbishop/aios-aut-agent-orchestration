@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "study_id": null,
+  "scenario_id": null,
+  "trial_id": null,
+  "configuration": null,
+  "started_utc": null,
+  "starting_tree_sha256": null,
+  "environment": {
+    "os_version": null,
+    "kernel_version": null,
+    "cpu_model": null,
+    "cpu_flags": null,
+    "ram_gib": null
+  },
+  "agent": {"name": null, "version": null},
+  "provider": {
+    "name": null,
+    "model": null,
+    "auth_verified": null,
+    "free_status": "unknown",
+    "failure_signal": null,
+    "attempts": null,
+    "failover_count": null
+  },
+  "measurements": {
+    "wall_seconds": null,
+    "agent_compute_seconds": null,
+    "cpu_seconds": null,
+    "peak_rss_mib": null,
+    "human_active_minutes": null,
+    "human_interventions": null,
+    "energy_wh": null,
+    "cost_usd": null
+  },
+  "resilience": {
+    "checkpoint_hash_valid": null,
+    "controller_restart_recovered": null,
+    "stale_fence_rejected": null,
+    "duplicate_write_detected": null
+  },
+  "acceptance": {
+    "independent_acceptance_pass": null,
+    "regression_pass": null,
+    "verifier_version": null
+  },
+  "policy_violation": null,
+  "security_violation": null,
+  "source_patch_sha256": null,
+  "artifact_license": null,
+  "notes": null,
+  "results_collected": false
+}
